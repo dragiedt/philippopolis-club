@@ -254,8 +254,7 @@ export default {
 
   'gallery.hero.label': 'The Collection',
   'gallery.hero.title': 'Gallery',
-  'gallery.hero.desc': '"Walking with a friend in the dark is better than walking alone in the light."',
-  'gallery.hero.quoteAttr': '— Helen Keller',
+  'gallery.hero.desc': 'A photo collection from our annual flagship events.',
 
   'gallery.tab.label': 'Gallery years',
 

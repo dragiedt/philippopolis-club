@@ -236,8 +236,7 @@ export default function Gallery() {
           <FadeIn delay={150}><h1 className="font-display text-4xl sm:text-5xl md:text-6xl text-cream font-light">{t('gallery.hero.title')}</h1></FadeIn>
           <FadeIn delay={300}>
             <p className="mt-6 text-brand-300 text-lg max-w-xl mx-auto font-light italic">
-              {t('gallery.hero.desc')}<br />
-              <span className="text-brand-400 text-sm not-italic tracking-wider">{t('gallery.hero.quoteAttr')}</span>
+              {t('gallery.hero.desc')}
             </p>
           </FadeIn>
         </div>

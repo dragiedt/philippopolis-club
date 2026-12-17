@@ -260,8 +260,7 @@ export default {
 
   'gallery.hero.label': 'Колекцията',
   'gallery.hero.title': 'Галерия',
-  'gallery.hero.desc': '„Направете от всеки един ден шедьовър."',
-  'gallery.hero.quoteAttr': '- Джон Удън',
+  'gallery.hero.desc': 'Фото колекция от нашите емблематични годишни събития.',
 
   'gallery.tab.label': 'Години в галерията',
 
