@@ -7,21 +7,13 @@ export interface EventData {
   highlighted?: boolean
   image?: string
   countdownTo?: string
+  imageSrcSet?: boolean
 }
 
-export const upcomingEvents: EventData[] = [
-  {
-    dateKey: 'event.upcoming.0.date',
-    titleKey: 'event.upcoming.0.title',
-    descKey: 'event.upcoming.0.desc',
-    typeKey: 'event.upcoming.0.type',
-    highlighted: true,
-    image: '/images/ouatip-logo-card.jpg',
-    countdownTo: '2026-10-17T18:00:00+03:00',
-  },
-]
+export const upcomingEvents: EventData[] = []
 
 export const pastEvents: EventData[] = [
+  { dateKey: 'event.past.ouatip.date', titleKey: 'event.past.ouatip.title', descKey: 'event.past.ouatip.desc', typeKey: 'event.past.ouatip.type', image: '/images/ouatip-logo-card.jpg', imageSrcSet: false },
   { dateKey: 'event.past.0.date', titleKey: 'event.past.0.title', descKey: 'event.past.0.desc', typeKey: 'event.past.0.type', image: '/images/natura-cigars-tasting.jpg' },
   { dateKey: 'event.past.1.date', titleKey: 'event.past.1.title', descKey: 'event.past.1.desc', typeKey: 'event.past.1.type', disclaimerKey: 'event.past.1.disclaimer', image: '/images/promotional-crowned-heads-padilla-cavalier.jpg' },
   { dateKey: 'event.past.2.date', titleKey: 'event.past.2.title', descKey: 'event.past.2.desc', typeKey: 'event.past.2.type', disclaimerKey: 'event.past.2.disclaimer', image: '/images/aganorsa-leaf-evening.jpg' },

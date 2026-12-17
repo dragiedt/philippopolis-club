@@ -180,10 +180,10 @@ export default {
   'countdown.min': 'Min',
   'countdown.sec': 'Sec',
 
-  'event.upcoming.0.date': 'October 2026',
-  'event.upcoming.0.title': 'Once Upon a Time in Philippopolis',
-  'event.upcoming.0.desc': 'Our flagship annual event — an unforgettable evening celebrating cigar culture, heritage, and fellowship. This event has now passed. We thank all of our guests! Event gallery will be available soon!',
-  'event.upcoming.0.type': 'Invitation',
+  'event.past.ouatip.date': 'October 2026',
+  'event.past.ouatip.title': 'Once Upon a Time in Philippopolis',
+  'event.past.ouatip.desc': 'Our flagship annual event — an unforgettable evening celebrating cigar culture, heritage, and fellowship. This event has now passed. We thank all of our guests! The event gallery is now available.',
+  'event.past.ouatip.type': 'Invitation',
 
   'event.past.0.date': 'September 2026',
   'event.past.0.title': 'Natura Cigars pre-sale tasting with distributor Nikolay Yordanov',

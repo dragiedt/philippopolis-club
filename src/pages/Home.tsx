@@ -237,12 +237,12 @@ export default function Home() {
               <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-gold-500/60 to-transparent" />
               <div className="relative p-8 md:p-10 flex flex-col md:flex-row md:items-center gap-6">
                 <div className="flex-1">
-                  <span className="text-gold-500 text-xs tracking-[0.2em] uppercase">{t('event.upcoming.0.date')}</span>
-                  <h3 className="font-display text-2xl md:text-3xl text-cream mt-2 mb-2 gold-shimmer">{t('event.upcoming.0.title')}</h3>
-                  <p className="text-brand-200 text-sm leading-relaxed max-w-xl">{t('event.upcoming.0.desc')}</p>
+                  <span className="text-gold-500 text-xs tracking-[0.2em] uppercase">{t('event.past.ouatip.date')}</span>
+                  <h3 className="font-display text-2xl md:text-3xl text-cream mt-2 mb-2 gold-shimmer">{t('event.past.ouatip.title')}</h3>
+                  <p className="text-brand-200 text-sm leading-relaxed max-w-xl">{t('event.past.ouatip.desc')}</p>
                 </div>
                 <div className="shrink-0">
-                  <span className="inline-block px-4 py-1.5 text-xs tracking-wider uppercase border border-gold-500/50 text-gold-500 group-hover:bg-gold-500/10 transition-colors duration-300">{t('event.upcoming.0.type')}</span>
+                  <span className="inline-block px-4 py-1.5 text-xs tracking-wider uppercase border border-gold-500/50 text-gold-500 group-hover:bg-gold-500/10 transition-colors duration-300">{t('event.past.ouatip.type')}</span>
                 </div>
               </div>
             </Link>

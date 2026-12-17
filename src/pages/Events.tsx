@@ -119,7 +119,7 @@ export default function Events() {
         </div>
       </section>
 
-      {/* Upcoming */}
+      {filteredUpcoming.length > 0 && (
       <section className="pt-24 md:pt-32 pb-8 md:pb-12 px-6 tobacco-leaf">
         <div className="mx-auto max-w-5xl">
           <FadeIn>
@@ -182,6 +182,7 @@ export default function Events() {
           </div>
         </div>
       </section>
+      )}
 
       {/* Past Events */}
       <section className="pt-8 md:pt-12 pb-24 md:pb-32 px-6 bg-brand-50 tobacco-leaf-warm">
@@ -205,7 +206,7 @@ export default function Events() {
                     <div className="relative h-48 md:h-64 overflow-hidden">
                       <img
                         src={event.image}
-                        srcSet={`${event.image.replace(/\.jpg$/, '-800.jpg')} 800w, ${event.image} 1600w`}
+                        srcSet={event.imageSrcSet === false ? undefined : `${event.image.replace(/\.jpg$/, '-800.jpg')} 800w, ${event.image} 1600w`}
                         sizes="(min-width: 1024px) 1024px, 100vw"
                         alt={t(event.titleKey)}
                         loading="lazy"

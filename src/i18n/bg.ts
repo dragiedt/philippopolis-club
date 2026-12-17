@@ -187,10 +187,10 @@ export default {
   'countdown.min': 'Мин',
   'countdown.sec': 'Сек',
 
-  'event.upcoming.0.date': 'Октомври 2026 г.',
-  'event.upcoming.0.title': 'Once Upon a Time in Philippopolis (Имало едно време във Филипопол)',
-  'event.upcoming.0.desc': 'Нашето водещо годишно събитие — незабравима вечер, посветена на премиум пурите, историята и приятелството. Събитието вече отмина. Благодарим на всички наши гости! Галерията от събитието ще бъде достъпна скоро!',
-  'event.upcoming.0.type': 'С покана',
+  'event.past.ouatip.date': 'Октомври 2026 г.',
+  'event.past.ouatip.title': 'Once Upon a Time in Philippopolis (Имало едно време във Филипопол)',
+  'event.past.ouatip.desc': 'Нашето водещо годишно събитие — незабравима вечер, посветена на премиум пурите, историята и приятелството. Събитието вече отмина. Благодарим на всички наши гости! Галерията от събитието вече е достъпна.',
+  'event.past.ouatip.type': 'По покана',
 
   'event.past.0.date': 'Септември 2026 г.',
   'event.past.0.title': 'Дегустация преди продажба на пурите Natura Cigars с дистрибутор Nikolay Yordanov',
