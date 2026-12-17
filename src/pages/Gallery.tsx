@@ -20,7 +20,7 @@ interface GalleryItem {
   bannerDesc?: string
 }
 
-const photos2025: GalleryItem[] = [
+const rawPhotos2025: GalleryItem[] = [
   { src: '/images/drive/GC_0043.jpg', alt: 'The club interior', altKey: 'gallery.alt.0', span: 'tall' },
   { src: '/images/drive/GC_0064.jpg', alt: 'Evening setting', altKey: 'gallery.alt.1', span: 'normal' },
   { src: '/images/drive/GC_0071.jpg', alt: 'The bar', altKey: 'gallery.alt.2', span: 'normal' },
@@ -90,6 +90,12 @@ const photos2025: GalleryItem[] = [
   { src: '/images/drive/GC_0278.jpg', alt: 'Evening ritual', altKey: 'gallery.alt.56', span: 'wide' },
   { src: '/images/drive/GC_0597.jpg', alt: 'The toast', altKey: 'gallery.alt.57', span: 'normal' },
 ]
+
+const photos2025: GalleryItem[] = rawPhotos2025.map((photo, i) => ({
+  ...photo,
+  alt: `Gentlemen's Club Philippopolis - Fly Me To The Moon - Image ${i + 1}`,
+  altKey: undefined,
+}))
 
 const photos2026: GalleryItem[] = Array.from({ length: 39 }, (_, i) => {
   const n = String(i + 1).padStart(3, '0')
