@@ -187,8 +187,7 @@ export default {
 
   'event.past.lampert.date': 'November 2026',
   'event.past.lampert.title': 'On Focus: Lampert Limitada 2026',
-  'event.past.lampert.subtitle': 'A presentation by Ventsislav Slavchev, SEO of Don Peso',
-  'event.past.lampert.desc': 'An evening dedicated to Lampert Limitada 2026.',
+  'event.past.lampert.desc': 'An evening dedicated to Lampert Limitada 2026 with Ventsislav Slavchev, CEO of Don Peso.',
   'event.past.lampert.type': 'Members Only',
 
   'event.past.bolivar.date': 'November 2026',

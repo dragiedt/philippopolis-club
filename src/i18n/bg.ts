@@ -194,8 +194,7 @@ export default {
 
   'event.past.lampert.date': 'Ноември 2026 г.',
   'event.past.lampert.title': 'On Focus: Lampert Limitada 2026',
-  'event.past.lampert.subtitle': 'Презентация от Венцислав Славчев, SEO на Don Peso',
-  'event.past.lampert.desc': 'Вечер, посветена на Lampert Limitada 2026.',
+  'event.past.lampert.desc': 'Вечер, посветена на Lampert Limitada 2026 с Венцислав Славчев, CEO на Don Peso.',
   'event.past.lampert.type': 'Само за членове',
 
   'event.past.bolivar.date': 'Ноември 2026 г.',
