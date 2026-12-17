@@ -1,4 +1,3 @@
-import { useRef } from 'react'
 import { Link } from 'react-router-dom'
 import FadeIn from '../components/FadeIn'
 import SectionDivider from '../components/SectionDivider'
@@ -19,11 +18,6 @@ const highlights = [
 
 export default function OnceUponATime() {
   const { t } = useLang()
-  const paymentRef = useRef<HTMLDivElement>(null)
-
-  const scrollToPayment = () => {
-    paymentRef.current?.scrollIntoView({ behavior: 'smooth' })
-  }
 
   const scrollToSection = (id: string) => {
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
@@ -72,13 +66,12 @@ export default function OnceUponATime() {
             </p>
           </FadeIn>
           <FadeIn delay={600}>
-            <button
-              type="button"
-              onClick={scrollToPayment}
+            <Link
+              to="/gallery"
               className="inline-flex items-center justify-center px-8 py-3.5 bg-gold-500 text-brand-900 text-sm tracking-widest uppercase font-medium hover:bg-gold-400 transition-colors duration-200"
             >
               {t('ouatip.hero.cta')}
-            </button>
+            </Link>
           </FadeIn>
         </div>
         <div className="absolute bottom-8 left-1/2 -translate-x-1/2">
@@ -235,7 +228,7 @@ export default function OnceUponATime() {
       </section>
 
       {/* Payment */}
-      <section ref={paymentRef} id="ouatip-payment" className="py-24 md:py-32 px-6 bg-brand-900 tobacco-leaf-dark gold-hairline-top scroll-mt-28">
+      <section id="ouatip-payment" className="py-24 md:py-32 px-6 bg-brand-900 tobacco-leaf-dark gold-hairline-top scroll-mt-28">
         <div className="mx-auto max-w-3xl">
           <FadeIn>
             <div className="text-center mb-6">

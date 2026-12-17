@@ -402,7 +402,7 @@ export default {
   'ouatip.hero.title': 'Once Upon a Time in Philippopolis',
   'ouatip.hero.subtitle': 'An unforgettable autumn evening filled with nostalgia, exceptional style, and the aroma of premium cigars.',
   'ouatip.hero.date': 'October 17, 2026 - Etra Hall, Plovdiv, Bulgaria',
-  'ouatip.hero.cta': 'Reserve Your Place',
+  'ouatip.hero.cta': 'See Event Gallery',
 
   'ouatip.intro.p1': 'The exclusive annual event of Gentlemen\'s Club Philippopolis is back — grander than ever! On October 17th, we will immerse ourselves in the atmosphere of early XXth-century Plovdiv — that remarkable city which was once the beating heart of Bulgarian industry!',
   'ouatip.intro.p2': 'An unforgettable autumn evening awaits us, filled with nostalgia, exceptional style, and the aroma of premium cigars!',
