@@ -263,6 +263,8 @@ export default {
   'gallery.hero.desc': '„Направете от всеки един ден шедьовър."',
   'gallery.hero.quoteAttr': '- Джон Удън',
 
+  'gallery.tab.label': 'Години в галерията',
+
   'gallery.banner.title': 'Fly Me to the Moon 2025 — Акценти от събитието',
   'gallery.banner.subtitle': 'Годишно събитие · 2025',
   'gallery.banner.tag': 'Акценти от събитието',

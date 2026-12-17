@@ -257,6 +257,8 @@ export default {
   'gallery.hero.desc': '"Walking with a friend in the dark is better than walking alone in the light."',
   'gallery.hero.quoteAttr': '— Helen Keller',
 
+  'gallery.tab.label': 'Gallery years',
+
   'gallery.banner.title': 'Fly Me to the Moon 2025 Event Highlights',
   'gallery.banner.subtitle': 'Annual Event · 2025',
   'gallery.banner.tag': 'Event Highlights',

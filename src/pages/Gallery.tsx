@@ -1,4 +1,4 @@
-import { useState, useCallback } from 'react'
+import { useState, useCallback, type KeyboardEvent } from 'react'
 import { createPortal } from 'react-dom'
 import SectionDivider from '../components/SectionDivider'
 import FadeIn from '../components/FadeIn'
@@ -105,13 +105,39 @@ export default function Gallery() {
   const { t } = useLang()
 
   usePageMeta({ title: t('seo.gallery.title'), description: t('seo.gallery.desc'), path: '/gallery' })
+  const [activeYear, setActiveYear] = useState<'2026' | '2025'>('2026')
   const [activeList, setActiveList] = useState<GalleryItem[] | null>(null)
   const [lbIdx, setLbIdx] = useState<number | null>(null)
+
+  const activePhotos = activeYear === '2026' ? photos2026 : photos2025
 
   const variant = galleryVariant
   const srcSetFor = gallerySrcSet
   const sizesFor = (span: GalleryItem['span']) =>
     span === 'wide' ? '(min-width: 1024px) 50vw, 100vw' : '(min-width: 1024px) 25vw, 50vw'
+
+  const years = ['2026', '2025'] as const
+
+  const selectYear = (year: '2026' | '2025') => {
+    if (year === activeYear) return
+    setLbIdx(null)
+    setActiveList(null)
+    setActiveYear(year)
+  }
+
+  const handleTabKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+    const current = years.indexOf(activeYear)
+    let next = current
+    if (event.key === 'ArrowRight') next = (current + 1) % years.length
+    else if (event.key === 'ArrowLeft') next = (current - 1 + years.length) % years.length
+    else if (event.key === 'Home') next = 0
+    else if (event.key === 'End') next = years.length - 1
+    else return
+    event.preventDefault()
+    const year = years[next]
+    selectYear(year)
+    document.getElementById(`gallery-tab-${year}`)?.focus()
+  }
 
   const openLightbox = (list: GalleryItem[], index: number) => {
     setActiveList(list)
@@ -176,7 +202,8 @@ export default function Gallery() {
                 srcSet={srcSetFor(photo.src)}
                 sizes={sizesFor(photo.span)}
                 alt={altFor(photo)}
-                loading="lazy"
+                loading={i < 4 ? 'eager' : 'lazy'}
+                fetchPriority={i < 2 ? 'high' : undefined}
                 decoding="async"
                 className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 ${photo.objectPos ? '' : 'object-[center_30%]'}`}
                 style={photo.objectPos ? { objectPosition: photo.objectPos } : undefined}
@@ -212,7 +239,7 @@ export default function Gallery() {
         </div>
       </section>
 
-      {/* 2026 */}
+      {/* Year tabs */}
       <section className="relative py-20 px-6 overflow-hidden tobacco-leaf">
         <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
           <div className="absolute top-0 left-1/4 w-96 h-96 bg-brand-800/20 rounded-full blur-[120px]" />
@@ -220,33 +247,47 @@ export default function Gallery() {
         </div>
         <div className="relative mx-auto max-w-7xl">
           <FadeIn>
-            <div className="mb-10 flex items-end gap-6">
-              <div>
-                <p className="text-gold-500 text-sm tracking-[0.3em] uppercase mb-2">Gallery</p>
-                <h2 className="font-display text-4xl md:text-5xl text-brand-900 font-light">2026</h2>
+            <div className="mb-10 text-center">
+              <p className="text-gold-500 text-sm tracking-[0.3em] uppercase mb-2">Gallery</p>
+              <div
+                role="tablist"
+                aria-label={t('gallery.tab.label')}
+                onKeyDown={handleTabKeyDown}
+                className="inline-flex flex-wrap justify-center gap-2 md:gap-3"
+              >
+                {years.map((year) => {
+                  const selected = year === activeYear
+                  return (
+                    <button
+                      key={year}
+                      id={`gallery-tab-${year}`}
+                      type="button"
+                      role="tab"
+                      aria-selected={selected}
+                      aria-controls="gallery-year-panel"
+                      tabIndex={selected ? 0 : -1}
+                      onClick={() => selectYear(year)}
+                      className={`px-6 py-2.5 border tracking-[0.2em] uppercase text-sm transition-colors duration-300 ${
+                        selected
+                          ? 'border-gold-500 text-gold-500 bg-brand-900'
+                          : 'border-brand-300 text-brand-600 hover:border-gold-500 hover:text-gold-500 bg-transparent'
+                      }`}
+                    >
+                      {year}
+                    </button>
+                  )
+                })}
               </div>
-              <div className="h-px flex-1 bg-brand-200 mb-3" />
             </div>
           </FadeIn>
-          {renderGrid(photos2026, '2026')}
-        </div>
-      </section>
 
-      <div className="px-6"><div className="mx-auto max-w-7xl"><FadeIn><SectionDivider /></FadeIn></div></div>
-
-      {/* 2025 */}
-      <section className="relative py-20 px-6 overflow-hidden tobacco-leaf">
-        <div className="relative mx-auto max-w-7xl">
-          <FadeIn>
-            <div className="mb-10 flex items-end gap-6">
-              <div>
-                <p className="text-gold-500 text-sm tracking-[0.3em] uppercase mb-2">Gallery</p>
-                <h2 className="font-display text-4xl md:text-5xl text-brand-900 font-light">2025</h2>
-              </div>
-              <div className="h-px flex-1 bg-brand-200 mb-3" />
-            </div>
-          </FadeIn>
-          {renderGrid(photos2025, '2025')}
+          <div
+            id="gallery-year-panel"
+            role="tabpanel"
+            aria-labelledby={`gallery-tab-${activeYear}`}
+          >
+            {renderGrid(activePhotos, activeYear)}
+          </div>
         </div>
       </section>
 
