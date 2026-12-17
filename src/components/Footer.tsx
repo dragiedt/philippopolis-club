@@ -56,7 +56,7 @@ export default function Footer() {
           </div>
 
           <div className="lg:col-span-4 lg:pl-4">
-            <div className="text-brand-400 text-sm space-y-4 md:space-y-2">
+            <div className="text-brand-400 text-sm space-y-4 md:space-y-1.5">
               <div>
                 <p className="text-cream/80 tracking-wider uppercase text-xs mb-1 md:mb-0.5">{t('contact.details.meetings')}</p>
                 <p>{t('contact.details.meetingsDay')}</p>
