@@ -16,16 +16,16 @@ export default function Footer() {
 
   return (
     <footer className="bg-brand-900 text-brand-300 cigar-wrapper">
-      <div className="mx-auto max-w-7xl px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12">
+      <div className="mx-auto max-w-7xl px-6 lg:px-8 py-16 md:py-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 md:gap-8">
           <div className="lg:col-span-5">
-            <div className="mb-6">
-              <img src="/images/logo-light.svg" alt="Gentlemen's Club Philippopolis" className="h-14 w-auto mx-auto lg:mx-0" />
+            <div className="mb-6 md:mb-4">
+              <img src="/images/logo-light.svg" alt="Gentlemen's Club Philippopolis" className="h-14 md:h-12 w-auto mx-auto lg:mx-0" />
             </div>
             <p className="text-brand-400 text-sm leading-relaxed max-w-md">
               {t('footer.desc')}
             </p>
-            <div className="flex items-center gap-4 mt-5">
+            <div className="flex items-center gap-4 mt-5 md:mt-4">
               <a href="https://www.facebook.com/profile.php?id=100088984060770" target="_blank" rel="noopener noreferrer" className="text-brand-400 hover:text-cream transition-colors">
                 <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
               </a>
@@ -40,8 +40,8 @@ export default function Footer() {
           </div>
 
           <div className="lg:col-span-3 lg:pl-4">
-            <h4 className="font-serif text-cream text-lg mb-4">{t('footer.navTitle')}</h4>
-            <ul className="flex flex-wrap gap-x-6 gap-y-2 md:block md:space-y-3">
+            <h4 className="font-serif text-cream text-lg mb-4 md:mb-3">{t('footer.navTitle')}</h4>
+            <ul className="flex flex-wrap gap-x-6 gap-y-2 md:block md:space-y-2">
               {navItems.map((item) => (
                 <li key={item.name}>
                   <Link
@@ -56,7 +56,7 @@ export default function Footer() {
           </div>
 
           <div className="lg:col-span-4 lg:pl-4">
-            <div className="text-brand-400 text-sm space-y-4">
+            <div className="text-brand-400 text-sm space-y-4 md:space-y-3">
               <div>
                 <p className="text-cream/80 tracking-wider uppercase text-xs mb-1">{t('contact.details.meetings')}</p>
                 <p>{t('contact.details.meetingsDay')}</p>
@@ -75,7 +75,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-brand-800 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <div className="mt-12 pt-8 md:mt-8 md:pt-6 border-t border-brand-800 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-brand-500 text-xs tracking-wider">
             {t('footer.copyright').replace('{year}', String(new Date().getFullYear()))}
           </p>

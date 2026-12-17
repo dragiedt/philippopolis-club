@@ -175,7 +175,7 @@ export default function Heritage() {
                     <h3 className="font-serif text-2xl text-brand-900">{t(item.titleKey)}</h3>
                   </div>
                   <div className="md:col-span-8">
-                    <p className="text-brand-600 leading-relaxed">{t(item.descKey)}</p>
+                    <p className="text-brand-600 leading-relaxed md:text-justify">{t(item.descKey)}</p>
                   </div>
                 </div>
               </FadeIn>
