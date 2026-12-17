@@ -66,17 +66,17 @@ export default function Events() {
           <div className="absolute inset-0 bg-[url('/images/shb-8024-1200.jpg')] bg-cover bg-center opacity-[0.12]" />
         </div>
         <div className="absolute inset-0 bg-brand-900/60" />
-        <div className="relative mx-auto max-w-7xl px-6 lg:px-8">
+        <div className="relative mx-auto max-w-7xl px-6 lg:px-8 text-center">
           <FadeIn>
             <p className="text-gold-500 text-sm tracking-[0.3em] uppercase mb-4">{t('events.hero.label')}</p>
           </FadeIn>
           <FadeIn delay={150}>
-            <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-cream font-light leading-tight max-w-3xl">
+            <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-cream font-light leading-tight max-w-3xl mx-auto">
               {t('events.hero.title')}
             </h1>
           </FadeIn>
           <FadeIn delay={300}>
-            <p className="mt-6 text-brand-300 text-lg max-w-xl font-light italic">
+            <p className="mt-6 text-brand-300 text-lg max-w-xl mx-auto font-light italic">
               {t('events.hero.quote')}<br />
               <span className="text-brand-400 text-sm not-italic tracking-wider">{t('events.hero.quoteAttr')}</span>
             </p>

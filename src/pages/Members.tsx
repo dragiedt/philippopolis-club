@@ -14,12 +14,12 @@ export default function Members() {
     <>
       <section className="relative pt-32 pb-12 md:pt-40 md:pb-20 bg-brand-900 cigar-wrapper overflow-hidden">
         <div className="absolute inset-0 bg-[url('/images/club-together-new.jpg')] bg-cover bg-center opacity-[0.12]" />
-        <div className="relative mx-auto max-w-7xl px-6 lg:px-8">
+        <div className="relative mx-auto max-w-7xl px-6 lg:px-8 text-center">
           <FadeIn>
             <p className="text-gold-500 text-sm tracking-[0.3em] uppercase mb-4">Members</p>
           </FadeIn>
           <FadeIn delay={150}>
-            <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-cream font-light leading-tight max-w-3xl">
+            <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-cream font-light leading-tight max-w-3xl mx-auto">
               Gentlemen&apos;s Club Philippopolis
             </h1>
           </FadeIn>

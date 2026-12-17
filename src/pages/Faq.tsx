@@ -43,17 +43,17 @@ export default function Faq() {
       {/* Hero */}
       <section className="relative pt-32 pb-12 md:pt-40 md:pb-20 bg-brand-900 cigar-wrapper overflow-hidden">
           <div className="absolute inset-0 bg-[url('/images/membership-hero-1200.jpg')] bg-cover bg-center opacity-[0.12]" />
-        <div className="relative mx-auto max-w-7xl px-6 lg:px-8">
+        <div className="relative mx-auto max-w-7xl px-6 lg:px-8 text-center">
           <FadeIn>
             <p className="text-gold-500 text-sm tracking-[0.3em] uppercase mb-4">{t('faq.hero.label')}</p>
           </FadeIn>
           <FadeIn delay={150}>
-            <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-cream font-light leading-tight max-w-3xl">
+            <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-cream font-light leading-tight max-w-3xl mx-auto">
               {t('faq.hero.title')}
             </h1>
           </FadeIn>
           <FadeIn delay={300}>
-            <p className="mt-6 text-brand-300 text-lg max-w-xl font-light italic">
+            <p className="mt-6 text-brand-300 text-lg max-w-xl mx-auto font-light italic">
               {t('faq.hero.quote')}<br />
               <span className="text-brand-400 text-sm not-italic tracking-wider">{t('faq.hero.quoteAttr')}</span>
             </p>
