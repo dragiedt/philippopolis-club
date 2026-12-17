@@ -99,11 +99,8 @@ export default function Heritage() {
               <>
                 <FadeIn>
                   <div>
-                    <p className="text-brand-600 text-lg leading-relaxed mb-6 md:text-justify">
-                      {t('heritage.story.p1')}
-                    </p>
                     <p className="text-brand-600 text-lg leading-relaxed md:text-justify">
-                      {t('heritage.story.p3')}
+                      {t('heritage.story.p1')}
                     </p>
                     <div className="mt-8 aspect-[16/9] overflow-hidden">
                       <img
