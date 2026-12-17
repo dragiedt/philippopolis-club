@@ -14,6 +14,7 @@ export const upcomingEvents: EventData[] = []
 
 export const pastEvents: EventData[] = [
   { dateKey: 'event.past.habanos.date', titleKey: 'event.past.habanos.title', descKey: 'event.past.habanos.desc', typeKey: 'event.past.habanos.type', image: '/images/habanos-gallery-pre-sale.jpg' },
+  { dateKey: 'event.past.lecce.date', titleKey: 'event.past.lecce.title', descKey: 'event.past.lecce.desc', typeKey: 'event.past.lecce.type' },
   { dateKey: 'event.past.lampert.date', titleKey: 'event.past.lampert.title', descKey: 'event.past.lampert.desc', typeKey: 'event.past.lampert.type', image: '/images/lampert-limitada-2026.jpg' },
   { dateKey: 'event.past.bolivar.date', titleKey: 'event.past.bolivar.title', descKey: 'event.past.bolivar.desc', typeKey: 'event.past.bolivar.type', image: '/images/bolivar-exclusivo-balcanes-night.jpg' },
   { dateKey: 'event.past.0.date', titleKey: 'event.past.0.title', descKey: 'event.past.0.desc', typeKey: 'event.past.0.type', image: '/images/natura-cigars-tasting.jpg' },

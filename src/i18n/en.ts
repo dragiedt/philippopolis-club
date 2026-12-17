@@ -190,6 +190,11 @@ export default {
   'event.past.habanos.desc': 'An exclusive pre-sale Habanos Experience.',
   'event.past.habanos.type': 'Guests',
 
+  'event.past.lecce.date': 'November 2026',
+  'event.past.lecce.title': 'XXIII Annual Meeting in Lecce, Italy organised by Alto Salento Cigar Club',
+  'event.past.lecce.desc': 'Sponsors: Diadema S.P.A, St. Dupont Italy, Champagne Laurent-Perrier',
+  'event.past.lecce.type': 'Guests',
+
   'event.past.lampert.date': 'November 2026',
   'event.past.lampert.title': 'On Focus: Lampert Limitada 2026',
   'event.past.lampert.desc': 'An evening dedicated to Lampert Limitada 2026 with Ventsislav Slavchev, CEO of Don Peso.',
