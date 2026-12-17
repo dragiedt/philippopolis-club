@@ -208,9 +208,7 @@ export default function Gallery() {
                 className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 ${photo.objectPos ? '' : 'object-[center_30%]'}`}
                 style={photo.objectPos ? { objectPosition: photo.objectPos } : undefined}
               />
-              <div className="absolute inset-0 bg-brand-900/0 group-hover:bg-brand-900/40 transition-all duration-500 flex items-end">
-                <span className="text-cream text-sm tracking-wider opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-500 p-4 font-light">{altFor(photo)}</span>
-              </div>
+              <div className="absolute inset-0 bg-brand-900/0 group-hover:bg-brand-900/40 transition-all duration-500" />
             </button>
           )}
         </FadeIn>
