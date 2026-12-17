@@ -96,7 +96,7 @@ const photos2026: GalleryItem[] = Array.from({ length: 39 }, (_, i) => {
   const spans: Array<GalleryItem['span']> = ['normal', 'normal', 'wide', 'normal', 'tall', 'normal', 'normal', 'wide', 'normal', 'normal', 'tall', 'normal']
   return {
     src: `/images/drive/GC2026_${n}.jpg`,
-    alt: `Gentlemen's Club Philippopolis 2026 - photo ${i + 1}`,
+    alt: `Gentlemen's Club Philippopolis - Once Upon a Time in Philippopolis - Image ${i + 1}`,
     span: spans[i % spans.length],
   }
 })
