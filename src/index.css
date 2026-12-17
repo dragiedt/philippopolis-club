@@ -33,6 +33,15 @@ html[lang="bg"] {
   --font-sans: "Literata", "Inter", system-ui, sans-serif;
 }
 
+/* Mobile-only English story trial: hyphenation reduces stretched word gaps. */
+@media (width < 48rem) {
+  html[lang="en"] .heritage-story-copy {
+    text-align: justify;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+  }
+}
+
 body {
   font-family: var(--font-sans);
   background-color: var(--color-cream);

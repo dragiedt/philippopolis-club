@@ -99,7 +99,7 @@ export default function Heritage() {
               <>
                 <FadeIn>
                   <div>
-                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify">
+                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify heritage-story-copy">
                       {t('heritage.story.p1')}
                     </p>
                     <div className="mt-8 aspect-[16/9] overflow-hidden">
@@ -117,22 +117,22 @@ export default function Heritage() {
                 </FadeIn>
                 <FadeIn>
                   <div className="mt-16 space-y-6">
-                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify">
+                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify heritage-story-copy">
                       {t('heritage.story.p4')}
                     </p>
-                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify">
+                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify heritage-story-copy">
                       {t('heritage.story.p5')}
                     </p>
-                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify">
+                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify heritage-story-copy">
                       {t('heritage.story.p6')}
                     </p>
-                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify">
+                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify heritage-story-copy">
                       {t('heritage.story.p7')}
                     </p>
-                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify">
+                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify heritage-story-copy">
                       {t('heritage.story.p8')}
                     </p>
-                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify">
+                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify heritage-story-copy">
                       {t('heritage.story.p9')}
                     </p>
                   </div>
