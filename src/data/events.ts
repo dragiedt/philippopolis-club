@@ -8,11 +8,13 @@ export interface EventData {
   image?: string
   countdownTo?: string
   imageSrcSet?: boolean
+  subtitleKey?: string
 }
 
 export const upcomingEvents: EventData[] = []
 
 export const pastEvents: EventData[] = [
+  { dateKey: 'event.past.lampert.date', titleKey: 'event.past.lampert.title', subtitleKey: 'event.past.lampert.subtitle', descKey: 'event.past.lampert.desc', typeKey: 'event.past.lampert.type', image: '/images/lampert-limitada-2026.jpg' },
   { dateKey: 'event.past.bolivar.date', titleKey: 'event.past.bolivar.title', descKey: 'event.past.bolivar.desc', typeKey: 'event.past.bolivar.type', image: '/images/bolivar-exclusivo-balcanes-night.jpg' },
   { dateKey: 'event.past.0.date', titleKey: 'event.past.0.title', descKey: 'event.past.0.desc', typeKey: 'event.past.0.type', image: '/images/natura-cigars-tasting.jpg' },
   { dateKey: 'event.past.ouatip.date', titleKey: 'event.past.ouatip.title', descKey: 'event.past.ouatip.desc', typeKey: 'event.past.ouatip.type', image: '/images/ouatip-logo-card.jpg', imageSrcSet: false },

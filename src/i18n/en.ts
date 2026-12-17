@@ -185,10 +185,16 @@ export default {
   'event.past.ouatip.desc': 'Our flagship annual event — an unforgettable evening celebrating cigar culture, heritage, and fellowship. This event has now passed. We thank all of our guests! The event gallery is now available.',
   'event.past.ouatip.type': 'Invitation',
 
+  'event.past.lampert.date': 'November 2026',
+  'event.past.lampert.title': 'On Focus: Lampert Limitada 2026',
+  'event.past.lampert.subtitle': 'A presentation by Ventsislav Slavchev, SEO of Don Peso',
+  'event.past.lampert.desc': 'An evening dedicated to Lampert Limitada 2026.',
+  'event.past.lampert.type': 'Members Only',
+
   'event.past.bolivar.date': 'November 2026',
   'event.past.bolivar.title': 'Bolivar Exclusivo Balcanes Night',
   'event.past.bolivar.desc': 'An evening dedicated to Bolivar Exclusivo Balcanes with honorary member Yury Stoychev.',
-  'event.past.bolivar.type': 'Guests',
+  'event.past.bolivar.type': 'Members Only',
 
   'event.past.0.date': 'October 2026',
   'event.past.0.title': 'Natura Cigars pre-sale tasting with distributor Nikolay Yordanov',
