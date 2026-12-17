@@ -192,6 +192,11 @@ export default {
   'event.past.ouatip.desc': 'Нашето водещо годишно събитие — незабравима вечер, посветена на премиум пурите, историята и приятелството. Събитието вече отмина. Благодарим на всички наши гости! Галерията от събитието вече е достъпна.',
   'event.past.ouatip.type': 'По покана',
 
+  'event.past.habanos.date': 'Ноември 2026 г.',
+  'event.past.habanos.title': 'Habanos Gallery: Exclusive Pre-Sale, Habanos Experience',
+  'event.past.habanos.desc': 'Ексклузивна предварителна продажба — Habanos Experience.',
+  'event.past.habanos.type': 'С гости',
+
   'event.past.lampert.date': 'Ноември 2026 г.',
   'event.past.lampert.title': 'On Focus: Lampert Limitada 2026',
   'event.past.lampert.desc': 'Вечер, посветена на Lampert Limitada 2026 с Венцислав Славчев, CEO на Don Peso.',

@@ -185,6 +185,11 @@ export default {
   'event.past.ouatip.desc': 'Our flagship annual event — an unforgettable evening celebrating cigar culture, heritage, and fellowship. This event has now passed. We thank all of our guests! The event gallery is now available.',
   'event.past.ouatip.type': 'Invitation',
 
+  'event.past.habanos.date': 'November 2026',
+  'event.past.habanos.title': 'Habanos Gallery: Exclusive Pre-Sale, Habanos Experience',
+  'event.past.habanos.desc': 'An exclusive pre-sale Habanos Experience.',
+  'event.past.habanos.type': 'Guests',
+
   'event.past.lampert.date': 'November 2026',
   'event.past.lampert.title': 'On Focus: Lampert Limitada 2026',
   'event.past.lampert.desc': 'An evening dedicated to Lampert Limitada 2026 with Ventsislav Slavchev, CEO of Don Peso.',
