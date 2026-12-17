@@ -86,7 +86,7 @@ export default function Heritage() {
                       <div key={section.titleKey}>
                         <h2 className="font-serif text-2xl md:text-3xl text-brand-900 font-light mb-6">{t(section.titleKey)}</h2>
                         {section.paragraphKeys.map((key) => (
-                          <p key={key} className="text-brand-600 text-lg leading-relaxed mb-4">
+                          <p key={key} className="text-brand-600 text-lg leading-relaxed mb-4 md:text-justify">
                             {t(key)}
                           </p>
                         ))}
@@ -120,22 +120,22 @@ export default function Heritage() {
                 </FadeIn>
                 <FadeIn>
                   <div className="mt-16 space-y-6">
-                    <p className="text-brand-600 text-lg leading-relaxed">
+                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify">
                       {t('heritage.story.p4')}
                     </p>
-                    <p className="text-brand-600 text-lg leading-relaxed">
+                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify">
                       {t('heritage.story.p5')}
                     </p>
-                    <p className="text-brand-600 text-lg leading-relaxed">
+                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify">
                       {t('heritage.story.p6')}
                     </p>
-                    <p className="text-brand-600 text-lg leading-relaxed">
+                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify">
                       {t('heritage.story.p7')}
                     </p>
-                    <p className="text-brand-600 text-lg leading-relaxed">
+                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify">
                       {t('heritage.story.p8')}
                     </p>
-                    <p className="text-brand-600 text-lg leading-relaxed">
+                    <p className="text-brand-600 text-lg leading-relaxed md:text-justify">
                       {t('heritage.story.p9')}
                     </p>
                   </div>
