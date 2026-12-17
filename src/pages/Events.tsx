@@ -230,9 +230,6 @@ export default function Events() {
                       <div className="flex flex-col md:flex-row md:items-start gap-4 md:gap-8">
                         <div className="flex-1">
                           <h3 className="font-serif text-2xl text-brand-900 mb-2">{t(event.titleKey)}</h3>
-                          {event.subtitleKey && (
-                            <p className="text-brand-500 text-sm tracking-wider mb-2">{t(event.subtitleKey)}</p>
-                          )}
                           <p className="text-brand-600 leading-relaxed">{t(event.descKey)}</p>
                         </div>
                         <div className="md:w-32 shrink-0">
@@ -251,9 +248,6 @@ export default function Events() {
                       </div>
                       <div className="flex-1">
                         <h3 className="font-serif text-2xl text-brand-900 mb-2">{t(event.titleKey)}</h3>
-                        {event.subtitleKey && (
-                          <p className="text-brand-500 text-sm tracking-wider mb-2">{t(event.subtitleKey)}</p>
-                        )}
                         <p className="text-brand-600 leading-relaxed">{t(event.descKey)}</p>
                       </div>
                       <div className="md:w-32 shrink-0">

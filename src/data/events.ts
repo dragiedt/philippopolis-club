@@ -8,13 +8,12 @@ export interface EventData {
   image?: string
   countdownTo?: string
   imageSrcSet?: boolean
-  subtitleKey?: string
 }
 
 export const upcomingEvents: EventData[] = []
 
 export const pastEvents: EventData[] = [
-  { dateKey: 'event.past.bolivar.date', titleKey: 'event.past.bolivar.title', subtitleKey: 'event.past.bolivar.subtitle', descKey: 'event.past.bolivar.desc', typeKey: 'event.past.bolivar.type', image: '/images/bolivar-exclusivo-balcanes-night.jpg' },
+  { dateKey: 'event.past.bolivar.date', titleKey: 'event.past.bolivar.title', descKey: 'event.past.bolivar.desc', typeKey: 'event.past.bolivar.type', image: '/images/bolivar-exclusivo-balcanes-night.jpg' },
   { dateKey: 'event.past.0.date', titleKey: 'event.past.0.title', descKey: 'event.past.0.desc', typeKey: 'event.past.0.type', image: '/images/natura-cigars-tasting.jpg' },
   { dateKey: 'event.past.ouatip.date', titleKey: 'event.past.ouatip.title', descKey: 'event.past.ouatip.desc', typeKey: 'event.past.ouatip.type', image: '/images/ouatip-logo-card.jpg', imageSrcSet: false },
   { dateKey: 'event.past.1.date', titleKey: 'event.past.1.title', descKey: 'event.past.1.desc', typeKey: 'event.past.1.type', disclaimerKey: 'event.past.1.disclaimer', image: '/images/promotional-crowned-heads-padilla-cavalier.jpg' },

@@ -194,8 +194,7 @@ export default {
 
   'event.past.bolivar.date': 'Ноември 2026 г.',
   'event.past.bolivar.title': 'Bolivar Exclusivo Balcanes Night',
-  'event.past.bolivar.subtitle': 'с Юри Стойчев',
-  'event.past.bolivar.desc': 'Вечер, посветена на Bolivar Exclusivo Balcanes.',
+  'event.past.bolivar.desc': 'Вечер, посветена на Bolivar Exclusivo Balcanes с почетния член Юри Стойчев.',
   'event.past.bolivar.type': 'С гости',
 
   'event.past.0.date': 'Октомври 2026 г.',
