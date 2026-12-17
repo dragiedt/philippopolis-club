@@ -192,7 +192,13 @@ export default {
   'event.past.ouatip.desc': 'Нашето водещо годишно събитие — незабравима вечер, посветена на премиум пурите, историята и приятелството. Събитието вече отмина. Благодарим на всички наши гости! Галерията от събитието вече е достъпна.',
   'event.past.ouatip.type': 'По покана',
 
-  'event.past.0.date': 'Септември 2026 г.',
+  'event.past.bolivar.date': 'Ноември 2026 г.',
+  'event.past.bolivar.title': 'Bolivar Exclusivo Balcanes Night',
+  'event.past.bolivar.subtitle': 'с Юри Стойчев',
+  'event.past.bolivar.desc': 'Вечер, посветена на Bolivar Exclusivo Balcanes.',
+  'event.past.bolivar.type': 'С гости',
+
+  'event.past.0.date': 'Октомври 2026 г.',
   'event.past.0.title': 'Дегустация преди продажба на пурите Natura Cigars с дистрибутор Nikolay Yordanov',
   'event.past.0.desc': 'Дегустация преди продажба на пурите Natura Cigars с дистрибутор Nikolay Yordanov.',
   'event.past.0.type': 'Само за членове',

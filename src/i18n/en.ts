@@ -185,7 +185,13 @@ export default {
   'event.past.ouatip.desc': 'Our flagship annual event — an unforgettable evening celebrating cigar culture, heritage, and fellowship. This event has now passed. We thank all of our guests! The event gallery is now available.',
   'event.past.ouatip.type': 'Invitation',
 
-  'event.past.0.date': 'September 2026',
+  'event.past.bolivar.date': 'November 2026',
+  'event.past.bolivar.title': 'Bolivar Exclusivo Balcanes Night',
+  'event.past.bolivar.subtitle': 'With Yury Stoychev',
+  'event.past.bolivar.desc': 'An evening dedicated to Bolivar Exclusivo Balcanes.',
+  'event.past.bolivar.type': 'Guests',
+
+  'event.past.0.date': 'October 2026',
   'event.past.0.title': 'Natura Cigars pre-sale tasting with distributor Nikolay Yordanov',
   'event.past.0.desc': 'A pre-sale tasting of Natura Cigars with distributor Nikolay Yordanov.',
   'event.past.0.type': 'Members Only',
