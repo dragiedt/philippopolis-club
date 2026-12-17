@@ -6,6 +6,7 @@ interface PageMeta {
   description: string
   path: string
   image?: string
+  robots?: string
 }
 
 const EN_BASE = 'https://philippopolis.club'
@@ -44,7 +45,11 @@ function setHreflang(hreflang: string, href: string) {
   document.head.appendChild(el)
 }
 
-export default function usePageMeta({ title, description, path, image = '/images/og-image.jpg' }: PageMeta) {
+function removeMeta(selector: string, attr: 'name' | 'property') {
+  document.head.querySelector(`meta[${attr}="${selector}"]`)?.remove()
+}
+
+export default function usePageMeta({ title, description, path, image = '/images/og-image.jpg', robots }: PageMeta) {
   const { lang } = useLang()
 
   useEffect(() => {
@@ -52,6 +57,11 @@ export default function usePageMeta({ title, description, path, image = '/images
     const url = `${base}${path}`
     document.title = title
     setMeta('description', 'name', description)
+    if (robots) {
+      setMeta('robots', 'name', robots)
+    } else {
+      removeMeta('robots', 'name')
+    }
     setCanonical(url)
     setMeta('og:title', 'property', title)
     setMeta('og:description', 'property', description)
@@ -73,5 +83,5 @@ export default function usePageMeta({ title, description, path, image = '/images
     setHreflang('en', enUrl)
     setHreflang('bg', bgUrl)
     setHreflang('x-default', enUrl)
-  }, [title, description, path, image, lang])
+  }, [title, description, path, image, robots, lang])
 }

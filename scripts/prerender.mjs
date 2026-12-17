@@ -29,6 +29,7 @@ const routes = [
   { path: '/contact', titleKey: 'seo.contact.title', descKey: 'seo.contact.desc' },
   { path: '/once-upon-a-time-in-philippopolis', titleKey: 'seo.ouatip.title', descKey: 'seo.ouatip.desc', image: '/images/ouatip-og.jpg', imageWidth: 1200, imageHeight: 630 },
   { path: '/faq', titleKey: 'seo.faq.title', descKey: 'seo.faq.desc' },
+  { path: '/members', title: "Members | Gentlemen's Club Philippopolis", description: "Members notice for Gentlemen's Club Philippopolis.", robots: 'noindex, nofollow', excludeFromSitemap: true },
 ]
 
 function priorityFor(path) {
@@ -72,6 +73,10 @@ function setHtmlLang(html, lang) {
 
 function removeOgLocaleAlternate(html) {
   return html.replace(/<meta property="og:locale:alternate" content="[^"]*"\s*\/?>\n?/g, '')
+}
+
+function removeMetaByName(html, name) {
+  return html.replace(new RegExp(`<meta name="${name}" content="[^"]*"\\s*\\/?>\\n?`, 'g'), '')
 }
 
 function setHreflang(html, alternates) {
@@ -194,13 +199,18 @@ const sitemapEntries = []
 for (const route of routes) {
   for (const { code, dict, base, basename } of languages) {
     let html = template
-    const title = dict[route.titleKey]
-    const desc = dict[route.descKey]
+    const title = route.title ?? dict[route.titleKey]
+    const desc = route.description ?? dict[route.descKey]
     const path = route.path === '/' ? '' : route.path
     const url = `${base}${path || '/'}`
 
     html = html.replace(/<title>[^<]*<\/title>/, `<title>${esc(title)}</title>`)
     html = setMeta(html, 'name', 'description', desc)
+    if (route.robots) {
+      html = setMeta(html, 'name', 'robots', route.robots)
+    } else {
+      html = removeMetaByName(html, 'robots')
+    }
     html = setLink(html, 'canonical', url)
     html = setMeta(html, 'property', 'og:title', title)
     html = setMeta(html, 'property', 'og:description', desc)
@@ -253,11 +263,13 @@ for (const route of routes) {
     writeFileSync(outPath, html)
     console.log(`prerendered ${code} ${route.path || '/'} -> ${outPath}`)
 
-    sitemapEntries.push({
-      loc: url,
-      changefreq: changefreqFor(route.path),
-      priority: priorityFor(route.path),
-    })
+    if (!route.excludeFromSitemap) {
+      sitemapEntries.push({
+        loc: url,
+        changefreq: changefreqFor(route.path),
+        priority: priorityFor(route.path),
+      })
+    }
   }
 }
 

@@ -8,6 +8,7 @@ import Gallery from './pages/Gallery'
 import Contact from './pages/Contact'
 import OnceUponATime from './pages/OnceUponATime'
 import Faq from './pages/Faq'
+import Members from './pages/Members'
 
 export function AppRoutes() {
   return (
@@ -21,6 +22,7 @@ export function AppRoutes() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/once-upon-a-time-in-philippopolis" element={<OnceUponATime />} />
         <Route path="/faq" element={<Faq />} />
+        <Route path="/members" element={<Members />} />
       </Route>
     </Routes>
   )
